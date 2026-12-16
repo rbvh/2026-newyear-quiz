@@ -1,0 +1,27 @@
+{
+  "mode": "daily",
+  "game_id": "2026-12-06",
+  "rounds": 2,
+  "answers": 3436,
+  "categories": {
+    "Other / Abstract": 1,
+    "Sports & Games": 1
+  },
+  "prompts": [
+    {
+      "round": 6,
+      "file": "06-empire-or-ruling-dynasty-from-history.txt",
+      "folder": "06-empire-or-ruling-dynasty-from-history",
+      "prompt": "Name an empire or ruling dynasty from history",
+      "answers": 2200
+    },
+    {
+      "round": 7,
+      "file": "07-video-game-published-by-nintendo.txt",
+      "folder": "07-video-game-published-by-nintendo",
+      "prompt": "Name a video game published by Nintendo",
+      "answers": 1236
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

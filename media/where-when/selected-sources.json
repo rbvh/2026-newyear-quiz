@@ -1,0 +1,38 @@
+{
+  "dataset": "sd16/timeguessr",
+  "revision": "1e3c6caeb5e7539b91ae6ec82f677e39da4586dc",
+  "photos": [
+    {
+      "file": "01.jpg",
+      "datasetFile": "UK_1912_1755.jpg",
+      "sha256": "66f818af1d34432d110665c85adc438133426afe8848fd8ff99b7dda0a539263"
+    },
+    {
+      "file": "02-no-hotel.jpg",
+      "datasetFile": "Australia_1954_2059.jpg",
+      "sha256": "8fffb570b8c87f35aae4f0aad9cce1a989021ca09ac48c067016101914a8dcba",
+      "originalSha256": "8bbf1afc6e955e480a357f2104cb3e6e2c7ee594b4d0113fa9662a76b4a5ea98",
+      "edit": {
+        "tool": "Built-in image_gen",
+        "purpose": "Remove the hotel name as an easy location clue.",
+        "prompt": "Remove ONLY the visible BOURNE HOTEL lettering on the upper-left building fascia, replacing letters and shadows with matching blank plaster. Preserve the full composition, perspective, lighting, texture and film grain. Keep the crown, boomerangs, wires, tram, cars, flags, architecture, sky, other signs and period colours unchanged."
+      },
+      "originalArchived": true
+    },
+    {
+      "file": "03.jpg",
+      "datasetFile": "USA_1941_1512.jpg",
+      "sha256": "de3c3b010b40645829a2085736e2733b27d3688b58e4d887ece03be64e1ce008"
+    },
+    {
+      "file": "04.jpg",
+      "datasetFile": "France_1914_399.jpg",
+      "sha256": "5328498e217dfaccd235281d3efcfe4d6b2c31029bbf85af4bb08fcd120008b3"
+    },
+    {
+      "file": "05.jpg",
+      "datasetFile": "Russia_1991_475.jpg",
+      "sha256": "ce31f5984a555e22c530c91cdec265b7ab57e3b114769a3f32c9bba889b8c7d2"
+    }
+  ]
+}

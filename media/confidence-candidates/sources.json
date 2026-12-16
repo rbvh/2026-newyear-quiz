@@ -1,0 +1,17 @@
+{
+  "retrieved": "2026-12-13",
+  "purpose": "Source record for the selected Eiffel Tower photograph.",
+  "images": [
+    {
+      "file": "eiffel-tower.jpg",
+      "structure": "Eiffel Tower",
+      "sourcePage": "https://travelanswersgroup.com/suggested-itineraries/culinary-travel",
+      "imageUrl": "https://travelanswersgroup.com/assets/Packages/Europe/2-UK-and-France-London-and-Paris-Discovery/London-and-Paris/Paris_Eiffel-Tower_Champe-de-Mars-Park_iStock-1226011651_web__ScaleWidthWzE5MjBd.jpg",
+      "answer": 674,
+      "destination": "Second floor from the esplanade",
+      "answerSource": "https://www.toureiffel.paris/en/faq/spot/how-can-you-walk-eiffel-tower-foot",
+      "secondFloorHeightMetres": 115,
+      "heightSource": "https://www.toureiffel.paris/fr/le-monument/chiffres-cle"
+    }
+  ]
+}

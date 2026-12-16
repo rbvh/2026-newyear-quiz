@@ -1,0 +1,36 @@
+[
+  {
+    "file": "media/estimation/sticky-notes.mp4",
+    "source": "https://www.youtube.com/watch?v=iXp2fIxIAx4",
+    "credit": "Guinness World Records",
+    "sourceStartSeconds": 19,
+    "clipLengthSeconds": 77,
+    "freezeAtSeconds": 7,
+    "result": 60,
+    "notes": "Full one-minute attempt with its original countdown and final result caption.",
+    "sha256": "e759cac051d1a5150dd9e19d0756577da7c2dadd3fdb8b5154eae0e2403c69e0"
+  },
+  {
+    "file": "media/estimation/marshmallows.mp4",
+    "source": "https://www.youtube.com/watch?v=Ynv3r2BRuG4",
+    "credit": "Guinness World Records",
+    "sourceStartSeconds": 3,
+    "clipLengthSeconds": 74,
+    "freezeAtSeconds": 7,
+    "result": 43,
+    "notes": "Edited coverage of the one-minute attempt; closing caption confirms 43. This is the filmed 2019 attempt, not the later record.",
+    "sha256": "d0a3a6eb8eac89166575896c26c5f8610629eec1870836719b427cec5e4484dc"
+  },
+  {
+    "file": "media/estimation/paper-plane.mp4",
+    "source": "https://www.youtube.com/watch?v=hfLUkv4Gvq8",
+    "credit": "Guinness World Records / David Rush",
+    "sourceStartSeconds": 0,
+    "clipLengthSeconds": 9,
+    "freezeAtSeconds": 1,
+    "result": 6.15,
+    "resultUnit": "seconds",
+    "notes": "The November 2023 filmed attempt; final stopwatch retained. Minimum flight two metres. First nine seconds; sound retained.",
+    "sha256": "d33048189bb9009875ac25bf25fa1f429be8fe2609128dca5ffaf581975e1227"
+  }
+]

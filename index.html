@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>NYE Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="rounds/shared/metal-vs.css?v=coaster-photos-28">
+  <link rel="stylesheet" href="rounds/krillion/theme.css?v=selected-32">
+  <link rel="stylesheet" href="rounds/krillion/checker.css?v=dive-5">
+  <link rel="stylesheet" href="features/countdown.css?v=live-duration-1">
+  <link rel="stylesheet" href="rounds/satellite/theme.css">
+  <link rel="stylesheet" href="rounds/originle/theme.css?v=pakistan-tiebreaker-3">
+  <link rel="stylesheet" href="rounds/shared/photo-viewer.css">
+  <link rel="stylesheet" href="rounds/where-when/theme.css">
+  <link rel="stylesheet" href="rounds/standalones/theme.css">
+  <link rel="stylesheet" href="rounds/estimation/theme.css?v=video-controls-1">
+  <link rel="stylesheet" href="rounds/confidence/theme.css?v=tonys-19">
+  <link rel="stylesheet" href="rounds/food-ratings/theme.css?v=food-locations-1">
+  <link rel="stylesheet" href="rounds/mystery-objects/theme.css?v=name-first-1">
+  <link rel="stylesheet" href="rounds/bluff-the-room/theme.css?v=answer-slots-1">
+  <link rel="stylesheet" href="rounds/live-finale/theme.css?v=host-led-35">
+  <link rel="stylesheet" href="features/scoreboard/theme.css?v=clean-header-4">
+  <link rel="stylesheet" href="features/leaderboard/theme.css?v=champion-1">
+  <link rel="stylesheet" href="features/intermission/theme.css?v=midpoint-1">
+  <script src="rounds/metal-roses/round.js" defer></script>
+  <script src="rounds/metal-coasters/round.js?v=coaster-photos-28" defer></script>
+  <script src="rounds/shared/metal-vs.js?v=coaster-photos-28" defer></script>
+  <script src="rounds/shared/order.js" defer></script>
+  <script src="rounds/shared/structure.js?v=midpoint-1" defer></script>
+  <script src="rounds/krillion/catalog.js?v=selected-32" defer></script>
+  <script src="rounds/krillion/round.js?v=selected-32" defer></script>
+  <script src="rounds/krillion/tiers.js?v=dive-5" defer></script>
+  <script src="rounds/krillion/media.js?v=selected-32" defer></script>
+  <script src="rounds/krillion/checker.js?v=selected-32" defer></script>
+  <script src="rounds/krillion/presentation.js?v=clean-notice-1" defer></script>
+  <script src="rounds/satellite/round.js" defer></script>
+  <script src="rounds/satellite/presentation.js" defer></script>
+  <script src="rounds/originle/guests.js?v=pakistan-tiebreaker-3" defer></script>
+  <script src="rounds/originle/selection.js?v=confirmed-clues-5" defer></script>
+  <script src="rounds/originle/round.js?v=confirmed-clues-5" defer></script>
+  <script src="rounds/originle/presentation.js?v=subtitles-default-1" defer></script>
+  <script src="rounds/shared/photo-viewer.js" defer></script>
+  <script src="rounds/where-when/round.js?v=edited-photo-36" defer></script>
+  <script src="rounds/where-when/presentation.js" defer></script>
+  <script src="rounds/standalones/round.js" defer></script>
+  <script src="rounds/standalones/presentation.js" defer></script>
+  <script src="rounds/estimation/round.js?v=ultimate-26" defer></script>
+  <script src="rounds/estimation/playback.js?v=video-controls-1" defer></script>
+  <script src="rounds/estimation/presentation.js?v=video-controls-1" defer></script>
+  <script src="rounds/confidence/round.js?v=confidence-20" defer></script>
+  <script src="rounds/confidence/rules.js?v=confidence-20" defer></script>
+  <script src="rounds/confidence/presentation.js?v=tonys-19" defer></script>
+  <script src="rounds/food-ratings/catalog.js?v=food-18" defer></script>
+  <script src="rounds/food-ratings/round.js?v=food-locations-1" defer></script>
+  <script src="rounds/food-ratings/presentation.js?v=food-locations-1" defer></script>
+  <script src="rounds/mystery-objects/catalog.js?v=cabinet-24" defer></script>
+  <script src="rounds/mystery-objects/round.js?v=cabinet-24" defer></script>
+  <script src="rounds/mystery-objects/presentation.js?v=name-first-1" defer></script>
+  <script src="rounds/bluff-the-room/round.js?v=beard-prompt-33" defer></script>
+  <script src="rounds/bluff-the-room/presentation.js?v=uncapped-scoring-1" defer></script>
+  <script src="rounds/live-finale/round.js?v=host-led-35" defer></script>
+  <script src="rounds/live-finale/controller.js?v=host-led-35" defer></script>
+  <script src="rounds/live-finale/presentation.js?v=host-scoring-1" defer></script>
+  <script src="quiz-data.js?v=nye-title-37" defer></script>
+  <script src="features/countdown.js?v=live-duration-1" defer></script>
+  <script src="features/countdown-audio.js" defer></script>
+  <script src="features/scoreboard/model.js?v=teams-1" defer></script>
+  <script src="features/scoreboard/ui.js?v=clean-header-4" defer></script>
+  <script src="features/leaderboard/leaderboard.js?v=champion-1" defer></script>
+  <script src="app.js?v=nye-title-37" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="top-actions">
+        <a class="quiet-button" href="rounds/krillion/">Answer Dive ↗</a>
+        <button class="icon-button" id="sound" aria-label="Mute sound effects" title="Sound effects (M)"></button>
+        <button class="icon-button" id="fullscreen" aria-label="Enter full screen" title="Full screen (F)">⛶</button>
+        <button class="quiet-button" id="open-editor">Edit quiz <span>↗</span></button>
+      </div>
+    </header>
+
+    <main id="stage" tabindex="-1"></main>
+
+    <footer class="bottom-bar">
+      <button class="quiet-button slide-menu-button" id="open-slides"><span class="grid-icon">▦</span> All slides <span id="slide-count"></span></button>
+      <div class="keyboard-hint"><kbd>←</kbd><kbd>→</kbd> navigate <span>·</span> <kbd>space</kbd> reveal <span>·</span> <button id="open-help">shortcuts</button></div>
+      <div class="navigation">
+        <button class="icon-button previous" id="previous" aria-label="Previous slide">←</button>
+        <span id="position">00 / 02</span>
+        <button class="next-button" id="next">Let's play <span>↗</span></button>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="slides-dialog" class="panel-dialog">
+    <div class="dialog-heading"><div><p class="eyebrow">THE RUNNING ORDER</p><h2>Tonight’s slides</h2></div><button class="icon-button" data-close aria-label="Close">✕</button></div>
+    <div class="slide-picker-tools"><span>Eight sets of five with standalone questions, then the ultimate round.</span><div><button class="quiet-button" id="expand-slides">Expand all</button><button class="quiet-button" id="collapse-slides">Collapse all</button></div></div>
+    <div id="slide-list" class="slide-list"></div>
+    <p class="dialog-note">Jump to any slide. Answers stay hidden until you reveal them.</p>
+  </dialog>
+
+  <dialog id="editor-dialog" class="editor-dialog">
+    <div class="dialog-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Edit the quiz</h2></div><button class="icon-button" data-close aria-label="Close">✕</button></div>
+    <div class="editor-tools"><button class="quiet-button" id="export">↓ Export quiz</button><button class="quiet-button" id="import">↑ Import quiz</button><input id="import-file" type="file" accept="application/json,.json" hidden><span>Saved in this browser</span></div>
+    <div class="clock-music-settings"><label>Clock music · final 30 seconds<input id="clock-music-file" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg"></label><p id="clock-music-status">Choose your 30-second recording, or use media/countdown-clock.mp3.</p></div>
+    <form id="editor-form">
+      <div class="field-row"><label>Quiz title<input id="quiz-title" maxlength="90" required></label><label>Subtitle<input id="quiz-subtitle" maxlength="180"></label></div>
+      <div class="question-toolbar"><label>Question<select id="question-select"></select></label><button class="quiet-button" type="button" id="add-question">＋ Add question</button></div>
+      <div class="field-row"><label>Round name<input id="question-round" maxlength="80" required></label><label>Timer (seconds; 60 = one minute, 0 = off)<input id="question-duration" type="number" min="0" max="3600" required></label></div>
+      <label>Question<textarea id="question-text" rows="3" maxlength="500" required></textarea></label>
+      <label>Answer<textarea id="question-answer" rows="2" maxlength="500" required></textarea></label>
+      <label>Answer detail<input id="answer-detail" maxlength="500" placeholder="A short explanation, shown with the answer"></label>
+      <div class="field-row"><label>Reveal photo<input id="answer-image" maxlength="2000" placeholder="media/rounds/photo.jpg"></label><label>Photo description<input id="answer-alt" maxlength="500" placeholder="Describe the reveal photo"></label></div>
+      <div class="field-row"><label>Photo credit<input id="answer-credit" maxlength="300"></label><label>Answer source URL<input id="answer-source" type="url" maxlength="2000" placeholder="https://…"></label></div>
+      <div class="field-row"><label>Media<select id="media-kind"><option value="none">No media</option><option value="bells">Built-in sound demo</option><option value="audio">Audio file</option><option value="video">Video file</option><option value="image">Image</option><option value="youtube">YouTube video</option></select></label><label id="media-source-label">File path or URL<input id="media-source" placeholder="media/clip.mp4 or https://…" maxlength="2000"></label></div>
+      <p class="field-help" id="media-help">Keep your clips in the media folder and enter their file names, e.g. media/song.mp3. YouTube needs an internet connection and a local web server; some videos block embedding.</p>
+      <div class="editor-footer"><button type="button" class="delete-button" id="delete-question">Delete question</button><button class="next-button" type="submit">Save changes <span>↗</span></button></div>
+      <p class="field-help">Switching questions saves your edits. Export a backup to keep your quiz; media files are stored separately.</p>
+    </form>
+  </dialog>
+
+  <dialog id="help-dialog" class="panel-dialog help-dialog">
+    <div class="dialog-heading"><div><p class="eyebrow">YOU’RE THE QUIZMASTER</p><h2>The controls</h2></div><button class="icon-button" data-close aria-label="Close">✕</button></div>
+    <dl class="shortcuts"><div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous / next slide</dd></div><div><dt><kbd>space</kbd></dt><dd>Reveal / hide the answer; advance estimation videos</dd></div><div><dt><kbd>T</kbd></dt><dd>Start / pause the timer</dd></div><div><dt><kbd>P</kbd></dt><dd>Play / pause question media</dd></div><div><dt><kbd>M</kbd></dt><dd>Mute / unmute sound effects</dd></div><div><dt><kbd>F</kbd></dt><dd>Toggle full screen</dd></div><div><dt><kbd>?</kbd></dt><dd>Show these shortcuts</dd></div></dl>
+    <p class="dialog-note">Choose 30s or 1 min to start the question timer live. Choose either again to restart at that duration. T starts the default timer or pauses/resumes the current one. Your Countdown recording starts at 30 seconds remaining. At zero, “Time’s up” appears and the recording finishes its closing note. Use M to mute, or set a question’s timer to 0 in Edit quiz to disable it. Choose the recording under Clock music in Edit quiz.</p>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

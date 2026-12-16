@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16",
+  "source": "Krillion public reveal data; ten questions selected for the Midnight Quiz",
+  "includes_quips": false,
+  "selected_question_ids": [
+    "daily/2026-07-17/3",
+    "daily/2026-07-18/7",
+    "daily/2026-09-29/6",
+    "daily/2026-11-06/1",
+    "daily/2026-12-06/7",
+    "daily/2026-08-15/3",
+    "daily/2026-09-30/7",
+    "daily/2026-11-24/5",
+    "daily/2026-07-21/7",
+    "daily/2026-12-06/6"
+  ],
+  "totals": {
+    "prompts": 10,
+    "answers": 13104,
+    "games": 9,
+    "files": 53
+  },
+  "files": {
+    "jsonl_gz": {
+      "bytes": 114839,
+      "sha256": "91351d7d039810b4942cc2d625d0e0e00442798aa677c3dd022e0d8e5f46b470"
+    },
+    "csv_gz": {
+      "bytes": 108355,
+      "sha256": "f0e19d711adbb7ea06481e525a4d716010a64656160d97228a619de6d7924fee"
+    }
+  }
+}

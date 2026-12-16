@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-11-06",
+  "rounds": 1,
+  "answers": 148,
+  "categories": {
+    "Food & Drink": 1
+  },
+  "prompts": [
+    {
+      "round": 1,
+      "file": "01-fruit-or-vegetable-that-is-red-on-the-inside.txt",
+      "folder": "01-fruit-or-vegetable-that-is-red-on-the-inside",
+      "prompt": "Name a fruit or vegetable that is red on the inside.",
+      "answers": 148
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

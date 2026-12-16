@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-07-21",
+  "rounds": 1,
+  "answers": 97,
+  "categories": {
+    "People & Entertainment": 1
+  },
+  "prompts": [
+    {
+      "round": 7,
+      "file": "07-mythical-creature.txt",
+      "folder": "07-mythical-creature",
+      "prompt": "Name a mythical creature",
+      "answers": 97
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

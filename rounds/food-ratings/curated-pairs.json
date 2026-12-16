@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "favourites": ["archive-2026-12-12-pair-02", "daily-2026-12-13-pair-09"],
+  "pairs": [
+    {
+      "id": "curated-desserts-2026-12-13",
+      "category": "Desserts",
+      "items": [
+        {"pair_id": "random-1-pair-01", "side": "A"},
+        {"pair_id": "archive-2026-12-12-pair-04", "side": "A"}
+      ]
+    },
+    {
+      "id": "curated-cheesy-snacks-2026-12-13",
+      "category": "Bottom of the menu",
+      "items": [
+        {"pair_id": "daily-2026-12-13-pair-02", "side": "B"},
+        {"pair_id": "archive-2026-12-12-pair-08", "side": "A"}
+      ]
+    },
+    {
+      "id": "curated-plant-based-2026-12-13",
+      "category": "Plant-based mains",
+      "items": [
+        {"pair_id": "archive-2026-12-12-pair-10", "side": "A"},
+        {"pair_id": "random-2-pair-10", "side": "B"}
+      ]
+    }
+  ]
+}

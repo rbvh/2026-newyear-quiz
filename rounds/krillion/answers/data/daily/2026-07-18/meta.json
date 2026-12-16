@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-07-18",
+  "rounds": 1,
+  "answers": 80,
+  "categories": {
+    "People & Entertainment": 1
+  },
+  "prompts": [
+    {
+      "round": 7,
+      "file": "07-greek-god-or-goddess.txt",
+      "folder": "07-greek-god-or-goddess",
+      "prompt": "Name a Greek god or goddess",
+      "answers": 80
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

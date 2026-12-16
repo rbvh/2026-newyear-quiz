@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-09-29",
+  "rounds": 1,
+  "answers": 304,
+  "categories": {
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 6,
+      "file": "06-animal-that-can-grow-longer-than-10-feet-3-m-including-the-t.txt",
+      "folder": "06-animal-that-can-grow-longer-than-10-feet-3-m-including-the-t",
+      "prompt": "Name an animal that can grow longer than 10 feet (3 m), including the tail",
+      "answers": 304
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

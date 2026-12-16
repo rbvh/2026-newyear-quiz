@@ -1,0 +1,17 @@
+{
+  "retrieved": "2026-12-13",
+  "images": [
+    {
+      "file": "tonys-milk-180g.png",
+      "credit": "Tony’s Chocolonely official product photo",
+      "sourcePage": "https://tonyschocolonely.com/products/milk-chocolate-32-180g/",
+      "imageUrl": "https://tonyschocolonely.com/cdn/shop/files/TC_packshot_UKBM180_front_rgb_16f9cf96-0912-4a6b-bd66-f4702fc5b38e.png?v=1772546241&width=1600",
+      "product": "Classic red-wrapper milk chocolate, 180 g, 32% cocoa",
+      "answer": 124,
+      "unit": "cocoa beans",
+      "answerSource": "https://tonyschocolonely.com/products/milk-chocolate-32-180g/",
+      "sourceWording": "We've used 124 cocoa beans to make this product.",
+      "imageNotes": "Official 1600px front-pack image variant, saved locally without retouching. The bean count is not printed on the visible front."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="600" viewBox="0 0 640 600">
+  <defs>
+    <pattern id="checks" width="64" height="64" patternUnits="userSpaceOnUse"><rect width="64" height="64" fill="#ecd4ba"/><path d="M0 0h32v64H0zM0 0h64v32H0z" fill="#c44d2d" opacity=".14"/></pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#463b26" flood-opacity=".12"/></filter>
+  </defs>
+  <rect x="70" y="50" width="500" height="500" rx="8" fill="url(#checks)" transform="rotate(7 320 300)"/>
+  <g filter="url(#shadow)">
+    <circle cx="235" cy="215" r="147" fill="#fffaf0" stroke="#d5c9b2" stroke-width="2"/>
+    <circle cx="235" cy="215" r="116" fill="none" stroke="#d5c9b2" stroke-width="2"/>
+    <circle cx="235" cy="215" r="105" fill="none" stroke="#e9e0cf"/>
+    <text x="235" y="247" font-family="Georgia,serif" font-size="100" text-anchor="middle" fill="#c44d2d">A</text>
+    <circle cx="410" cy="390" r="147" fill="#fffaf0" stroke="#d5c9b2" stroke-width="2"/>
+    <circle cx="410" cy="390" r="116" fill="none" stroke="#d5c9b2" stroke-width="2"/>
+    <circle cx="410" cy="390" r="105" fill="none" stroke="#e9e0cf"/>
+    <text x="410" y="422" font-family="Georgia,serif" font-size="100" text-anchor="middle" fill="#c44d2d">B</text>
+  </g>
+  <g stroke="#777363" stroke-width="5" stroke-linecap="round" fill="none"><path d="M60 160v65q0 18 14 18v125M74 160v65M88 160v65q0 18-14 18"/><path d="M589 279v157M589 279q-24 16-21 77h21"/></g>
+  <g transform="translate(176 466) rotate(-12)"><circle r="52" fill="#c44d2d"/><text y="-6" text-anchor="middle" fill="#fffaf0" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">A MATTER</text><text y="15" text-anchor="middle" fill="#fffaf0" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">OF TASTE</text></g>
+</svg>

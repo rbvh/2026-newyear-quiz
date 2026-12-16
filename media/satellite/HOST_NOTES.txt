@@ -1,0 +1,69 @@
+SPACE PICTURE QUIZ — HOST NOTES
+
+The active images are 01.jpg, 02.png, 03-hajj.jpg, 04-beirut.jpg and 05.png. The original Mecca and French forest-fire images remain archived and are not used in the quiz.
+
+01 — BURNING MAN
+Suggested question: Which festival is shown here?
+Answer: Burning Man, at Black Rock City in Nevada, USA.
+Acquired: 26 August 2024.
+Source: https://www.esa.int/ESA_Multimedia/Images/2024/09/Earth_from_Space_Burning_Man_festival
+Credit: contains modified Copernicus Sentinel data (2024), processed by ESA.
+Preparation: unlabelled full-resolution TIFF converted to JPEG. No geographical retouching.
+
+02 — SUEZ CANAL BLOCKAGE
+Suggested question: Which event caused this queue of ships in March 2021?
+Answer: The Ever Given blocking the Suez Canal. Accept the Suez Canal blockage.
+Image date: 29 March 2021.
+This frame shows waiting ships near Port Said, at the northern entrance. It does not show the ship physically wedged across the canal.
+Source: https://www.esa.int/ESA_Multimedia/Images/2021/04/Suez_Canal_traffic_jam
+Credit: Contains modified Copernicus Sentinel data (2021), processed by ESA.
+Preparation: still extracted from the source animation; overlaid place names, date, scale and leader line removed using AI-assisted image editing.
+
+03 — HAJJ PILGRIMAGE (active file: 03-hajj.jpg)
+Question: What event is this?
+Answer: The Hajj pilgrimage. Accept Hajj.
+Image: dense crowds circling the Kaaba at the Grand Mosque in Mecca, Saudi Arabia, during the 2019 Hajj pilgrimage, on the first afternoon of Eid Al Adha.
+Satellite: KhalifaSat.
+Source: https://www.thenationalnews.com/uae/science/khalifasat-captures-stunning-image-of-hajj-pilgrimage-1.898294
+Credit: KhalifaSat / Mohammed bin Rashid Space Centre / WAM, via The National.
+Preparation: original downloaded JPEG copied from the shortlisted Hajj preview. No cropping, label removal, or geographical retouching.
+The original city photograph remains archived as 03.jpg; it is no longer used in the quiz.
+
+ARCHIVED ORIGINAL IMAGE 03 (03.jpg, not used in the quiz)
+03 — MECCA / HAJJ
+Suggested question: Which holy city is shown here?
+Answer: Mecca (Makkah), Saudi Arabia.
+Alternative question: Which pilgrimage are the large tent camps used for?
+Alternative answer: Hajj.
+Image date: 29 July 2023. This photograph is not evidence that Hajj was taking place on that date.
+Source: https://science.nasa.gov/earth/earth-observatory/mecca-from-above-153954/
+Credit: NASA / ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, NASA Johnson Space Center. Astronaut photograph ISS069-E-39069, Expedition 69.
+Preparation: downloaded the unlabelled full-resolution original; no generative retouching.
+
+04 — BEIRUT PORT EXPLOSION (active file: 04-beirut.jpg)
+Question: What event is this?
+Answer: The Beirut port explosion. Accept the Beirut explosion.
+Event date: 4 August 2020.
+Image date: 5 August 2020, the day after the explosion.
+The blast crater is visible beside the grain silos and destroyed port warehouses in Beirut, Lebanon.
+Source: https://activations.zki.dlr.de/en/activations/items/ACT148.html
+Credit: © 2020 European Space Imaging, via DLR / ZKI.
+Preparation: original downloaded JPEG copied from the shortlisted Beirut preview. No cropping, label removal, or geographical retouching.
+The original French forest-fire image remains archived as 04.png; its exact ESA source and acquisition date are unconfirmed.
+
+05 — AIRCRAFT DURING COVID-19
+Suggested question: What global event explains the number of parked aircraft in these May 2020 images?
+Answer: The Covid-19 pandemic and the resulting travel restrictions / grounding of flights.
+Locations, clockwise from top left: Victorville, California; Teruel, Spain; Alice Springs, Australia; Lourdes, France.
+Source: https://www.esa.int/ESA_Multimedia/Images/2020/06/Parked_planes
+Context: https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Parking_in_a_pandemic
+Credit: contains modified Copernicus Sentinel data (2020), processed by ESA.
+Preparation: four-panel source retained; overlaid place-name captions removed using AI-assisted image editing.
+
+CREDITS AND MODIFICATIONS
+ESA source pages offer CC BY-SA 3.0 IGO or ESA Standard Licence. Retouched ESA images are adaptations; keep the credits and this modification notice with your quiz materials, for example on the answer/credits page. Licence: https://creativecommons.org/licenses/by-sa/3.0/igo/
+These are quiz illustrations. AI-assisted label removal can also alter small surrounding image details; use the linked originals for precise geographic or counting tasks.
+
+EDIT PROMPTS
+02: Remove the overlaid Port Said and Suez Canal entry labels, leader line, date and scale; preserve the photographic composition, ships and geography.
+05: Remove the four overlaid place-name captions; preserve the four photographs, aircraft, runways, colours and panel dividers.

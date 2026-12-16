@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "title": "What on earth is it?",
+  "questionCount": 5,
+  "locked_ids": [
+    "hennepin-perm-machine-1928",
+    "188859",
+    "wellcome-dental-key-L0058898",
+    "smg-ear-trumpet-co77857",
+    "futuremuseum-clockwork-fly-catcher"
+  ],
+  "remainingPlaces": 0,
+  "points": {
+    "purpose": 1,
+    "overrides": {
+      "futuremuseum-clockwork-fly-catcher": 3
+    }
+  },
+  "purposeRule": "A correct description earns the points shown: 3 for the fly catcher, 1 for each other object. The exact historical name is not required.",
+  "question_ids": {
+    "futuremuseum-clockwork-fly-catcher": "set-8-question-1",
+    "hennepin-perm-machine-1928": "set-8-question-2",
+    "188859": "set-8-question-3",
+    "wellcome-dental-key-L0058898": "set-8-question-4",
+    "smg-ear-trumpet-co77857": "set-8-question-5"
+  }
+}

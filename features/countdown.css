@@ -1,0 +1,80 @@
+/* The clock gets its own column when started, keeping the question visible. */
+#stage.has-countdown{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;position:relative}
+#stage.has-countdown>.question-slide{grid-column:1;grid-row:1;min-width:0}
+.quiz-countdown{grid-column:1;grid-row:2;display:flex;align-items:center;gap:18px;padding:0 3vw 18px;color:var(--ink);font-variant-numeric:tabular-nums;align-self:end}
+.countdown-face{min-width:0}
+.countdown-caption{font-size:9px;letter-spacing:1.6px;color:var(--muted);margin:0 0 4px;line-height:1.6}
+.countdown-number{font-size:24px;line-height:1.1;letter-spacing:-1px}
+.countdown-controls{display:flex;align-items:center;justify-content:center;gap:10px}
+.countdown-presets,.countdown-playback{display:flex;align-items:center;justify-content:center;gap:8px}
+.countdown-playback:has(>[hidden]:first-child):has(>[hidden]:last-child){display:none}
+.countdown-preset{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.countdown-preset:hover,.countdown-preset[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.countdown-expanded .countdown-controls{flex-direction:column}
+.quiz-countdown button[hidden]{display:none}
+.quiz-countdown button{font:inherit;font-size:12px;border-radius:6px;cursor:pointer;touch-action:manipulation;padding:11px 16px;white-space:nowrap}
+.countdown-toggle{background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+.countdown-toggle:hover{background:var(--orange);border-color:var(--orange);color:var(--paper)}
+.countdown-reset{background:transparent;color:inherit;border:1px solid var(--line)}
+.countdown-reset:hover{background:#88888818}
+.countdown-progress{display:none}
+.countdown-announcement{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#stage.countdown-expanded{grid-template-columns:minmax(0,1fr) clamp(230px,25vw,350px);grid-template-rows:minmax(0,1fr);column-gap:22px}
+.countdown-expanded .quiz-countdown{grid-column:2;grid-row:1;align-self:center;flex-direction:column;gap:26px;padding:30px 18px;margin:20px 0;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--paper) 85%,transparent);text-align:center;box-shadow:0 18px 70px #0000000c}
+.countdown-expanded .countdown-caption{font-size:10px;margin-bottom:16px;letter-spacing:2px}
+.countdown-expanded .countdown-number{font-size:clamp(72px,7.8vw,116px);letter-spacing:-.055em;font-weight:600;line-height:1;font-family:Arial,Helvetica,sans-serif}
+.countdown-expanded .countdown-face{width:100%}
+.countdown-expanded .countdown-progress{display:block;height:4px;overflow:hidden;border-radius:8px;margin-top:24px;background:var(--line)}
+.countdown-progress>span{display:block;width:var(--countdown-progress);height:100%;background:var(--orange)}
+body[data-theme="default"] .quiz-countdown{--countdown-warning-ink:#955b0a;--countdown-finished-ink:#b74029}
+.quiz-countdown[data-phase="warning"]{color:var(--countdown-warning-ink,#efb257);border-color:#efb25799;box-shadow:0 0 45px #efb25714}
+.quiz-countdown[data-phase="warning"] .countdown-caption{color:var(--countdown-warning-ink,#efb257)}
+.quiz-countdown[data-phase="warning"] .countdown-progress>span{background:#efb257}
+.countdown-warning .countdown-number{animation:countdown-pulse 1s ease-out infinite}
+#stage.countdown-warning::after,#stage.countdown-finished::after{content:"";position:absolute;inset:5px -1vw;border-radius:16px;pointer-events:none;border:2px solid #efb2575c;box-shadow:inset 0 0 35px #efb2570c;z-index:2}
+#stage.countdown-finished::after{border-color:#ed806680;box-shadow:inset 0 0 45px #ed806618;animation:countdown-end .8s ease-out both}
+.quiz-countdown[data-phase="finished"]{border-color:#ed806699;color:var(--countdown-finished-ink,#ef9c87);background:color-mix(in srgb,var(--paper) 94%,#ed8066 6%)}
+.quiz-countdown[data-phase="finished"] .countdown-caption{color:var(--countdown-finished-ink,#ef9c87);font-weight:700;font-size:16px;letter-spacing:2px}
+.countdown-expanded .krillion-question h1{font-size:clamp(30px,min(3.3vw,5.6vh),52px)}
+.countdown-expanded .duel-question .question-copy h1{font-size:clamp(44px,min(7vw,12vh),112px)}
+.countdown-expanded .duel-question.is-revealed .question-copy h1{font-size:clamp(30px,min(3.8vw,7vh),64px)}
+.countdown-expanded .duel-question.is-revealed .question-layout{gap:2vw}
+.countdown-expanded .duel-options{gap:10px;font-size:10px;letter-spacing:1px}
+.countdown-expanded .duel-options>span{padding:9px 13px}
+@keyframes countdown-pulse{0%{transform:scale(1.055);text-shadow:0 0 25px #efb25740}70%,100%{transform:scale(1);text-shadow:none}}
+@keyframes countdown-end{from{box-shadow:inset 0 0 80px #ed806638}to{box-shadow:inset 0 0 35px #ed806610}}
+@media(min-width:901px) and (max-height:760px){.quiz-countdown{padding-bottom:10px}.countdown-expanded .quiz-countdown{gap:22px;padding:26px 15px}.countdown-expanded .krillion-question-content{padding-top:0;padding-bottom:0}.has-countdown .krillion-question{padding-top:14px;padding-bottom:14px}.has-countdown .krillion-question .question-meta{margin-bottom:12px}.has-countdown .krillion-result{padding:14px 18px;margin-top:12px}.has-countdown .krillion-again{margin-top:10px}.has-countdown .krillion-question .krillion-instruction{margin-bottom:14px}.has-countdown .krillion-tier-hint{margin-top:12px}}
+@media(max-width:900px){#stage.countdown-expanded{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:0}.countdown-expanded .quiz-countdown{grid-column:1;grid-row:2;flex-direction:row;align-self:auto;justify-content:space-between;margin:0 0 22px;padding:22px 24px;gap:16px}.countdown-expanded .countdown-number{font-size:88px}.countdown-expanded .countdown-face{width:auto;flex:1}.countdown-expanded .countdown-controls{flex-direction:column}.countdown-expanded .countdown-caption{margin-bottom:8px;font-size:9px}.countdown-expanded .countdown-progress{margin-top:12px}.countdown-expanded .krillion-question h1{font-size:clamp(32px,6vw,48px)}.countdown-expanded .duel-question .question-copy h1{font-size:clamp(40px,10vw,90px)}#stage.countdown-warning::after,#stage.countdown-finished::after{inset:4px -2vw}}
+@media(max-width:400px){.countdown-expanded .quiz-countdown{padding:20px 14px;gap:12px}.countdown-expanded .countdown-number{font-size:70px}.quiz-countdown button{padding:10px 12px}.quiz-countdown{padding-left:0;padding-right:0}}
+/* Countdown-inspired analogue dial, drawn locally rather than a show screenshot. */
+.countdown-dial{display:none}
+.countdown-expanded .quiz-countdown{padding:24px 18px;gap:20px}
+.countdown-expanded .countdown-caption{margin-bottom:14px}
+.countdown-expanded .countdown-dial{display:block;width:100%;max-width:290px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 6px 12px #0004)}
+.clock-rim-outer{fill:#899aac;stroke:#e6edf2;stroke-width:2}
+.clock-rim-inner{fill:#e2e8ef}
+.clock-blue-face{fill:#193c73;stroke:#6f93be;stroke-width:2}
+.countdown-tick{stroke:#dbe5ed;stroke-width:2;stroke-linecap:round}
+.countdown-tick.major{stroke-width:4}
+.countdown-tick.is-lit{stroke:#ffda70;filter:drop-shadow(0 0 3px #ffd36366)}
+.clock-labels{fill:#edf3f7;font:500 25px Arial,Helvetica,sans-serif;text-anchor:middle;font-variant-numeric:tabular-nums}
+.clock-inner-ring{fill:none;stroke:#b4cbe321;stroke-width:1}
+.countdown-hand{transform-origin:160px 160px;transition:transform .1s linear}
+.quiz-countdown[data-state="idle"] .countdown-hand{transition:none}
+.clock-hand-shadow{fill:#092345;transform:translate(2px,2px)}
+.clock-hand-fill{fill:#ffe17d;stroke:#e8bc4e;stroke-width:1}
+.clock-hub-outer{fill:#e1c16d;stroke:#ffebb0;stroke-width:1}
+.clock-hub{fill:#f4ead0}
+.countdown-expanded .countdown-number{font-size:clamp(34px,3.8vw,48px);font-weight:500;letter-spacing:-.03em}
+.countdown-warning .countdown-number{animation:none}
+.countdown-warning .countdown-dial{animation:countdown-pulse 1s ease-out infinite}
+.quiz-countdown[data-phase="finished"] .clock-hand-fill{fill:#ffa48b;stroke:#ea8d74}
+.quiz-countdown[data-phase="finished"] .countdown-tick.is-lit{stroke:#ffd27c}
+.clock-music-settings{margin:0 0 22px;padding:16px;border:1px solid var(--line);border-radius:8px}
+.clock-music-settings label{margin:0}
+.clock-music-settings input{padding:9px;font-size:12px;max-width:100%}
+#clock-music-status{font-size:11px;color:var(--muted);line-height:1.6;margin:10px 0 0;overflow-wrap:anywhere}
+@media(min-width:901px) and (max-height:760px){.countdown-expanded .quiz-countdown{padding:20px 16px;gap:18px}.countdown-expanded .countdown-dial{max-width:240px;margin-bottom:12px}.countdown-expanded .countdown-caption{margin-bottom:12px}.countdown-expanded .countdown-number{font-size:38px}}
+@media(max-width:900px){.countdown-expanded .quiz-countdown{padding:22px 24px}.countdown-expanded .countdown-dial{max-width:245px;margin-bottom:12px}.countdown-expanded .countdown-number{font-size:36px}}
+@media(max-width:400px){.countdown-expanded .quiz-countdown{padding:18px 14px}.countdown-expanded .countdown-number{font-size:32px}.countdown-expanded .countdown-caption{font-size:8px;letter-spacing:1px}}
+@media(prefers-reduced-motion:reduce){.countdown-warning .countdown-number,.countdown-warning .countdown-dial,#stage.countdown-finished::after{animation:none}.countdown-hand{transition:none}}

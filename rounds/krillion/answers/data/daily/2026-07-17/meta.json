@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-07-17",
+  "rounds": 1,
+  "answers": 61,
+  "categories": {
+    "Food & Drink": 1
+  },
+  "prompts": [
+    {
+      "round": 3,
+      "file": "03-type-of-cheese.txt",
+      "folder": "03-type-of-cheese",
+      "prompt": "Name a type of cheese",
+      "answers": 61
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

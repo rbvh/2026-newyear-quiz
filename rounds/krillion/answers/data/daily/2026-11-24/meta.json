@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-11-24",
+  "rounds": 1,
+  "answers": 8059,
+  "categories": {
+    "Animals & Nature": 1
+  },
+  "prompts": [
+    {
+      "round": 5,
+      "file": "05-animal-with-webbed-feet.txt",
+      "folder": "05-animal-with-webbed-feet",
+      "prompt": "Name an animal with webbed feet",
+      "answers": 8059
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

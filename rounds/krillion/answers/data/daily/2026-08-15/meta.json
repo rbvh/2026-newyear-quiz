@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-08-15",
+  "rounds": 1,
+  "answers": 149,
+  "categories": {
+    "Food & Drink": 1
+  },
+  "prompts": [
+    {
+      "round": 3,
+      "file": "03-italian-dish.txt",
+      "folder": "03-italian-dish",
+      "prompt": "Name an Italian dish",
+      "answers": 149
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e7">
+  <title>Rate the Plate · Pick five pairs</title>
+  <link rel="stylesheet" href="candidates.css?v=picker-2">
+  <script src="catalog.js?v=picker-4" defer></script>
+  <script src="selection.js?v=picker-1" defer></script>
+  <script src="candidates.js?v=picker-2" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div><p class="eyebrow">AFTER HOURS / HOST PICKER</p><h1>Rate the <em>Plate.</em></h1><p class="intro">Which plate did the crowd rate higher?</p><p>Choose five pairs for your food question. Click a photo for a closer look.<br>Ratings stay hidden until you reveal them.</p></div>
+      <div class="format-stamp" aria-label="53 pairs, choose 5"><strong id="pool-count">53</strong><span>PAIRS ON THE MENU</span><b>YOUR PICK OF FIVE</b></div>
+    </header>
+
+    <section class="selection-bar" aria-label="Save your selection">
+      <div class="selection-count"><strong id="selection-count">0 / 5</strong><span>pairs chosen</span></div>
+      <div class="save-actions"><button id="save-selection" type="button" class="primary" disabled>Save these five</button><button id="export-selection" type="button" disabled>Download selection</button></div>
+      <p id="save-status" role="status" aria-live="polite">Choose five pairs to save your question.</p>
+    </section>
+
+    <section class="shortlist-section" aria-labelledby="shortlist-heading">
+      <div class="section-heading"><h2 id="shortlist-heading">Your five, in order</h2><button id="clear-selection" type="button" class="text-button" disabled>Clear choices</button></div>
+      <p id="shortlist-empty" class="muted">Use “Choose this pair” below. Your choices will appear here.</p>
+      <ol id="shortlist" class="shortlist"></ol>
+    </section>
+
+    <aside class="menu-note" aria-labelledby="menu-heading">
+      <h2 id="menu-heading">A more varied menu</h2>
+      <p>Your favourites, <b>12 and 09</b>, plus three new comparisons: <b>51 · Desserts</b>, <b>52 · Bottom of the menu</b> and <b>53 · Plant-based mains</b>.</p>
+      <details><summary>What do the scores mean?</summary><p>We compare each food’s frozen Scrandle score out of 100. Modern scores come from player choices; they aren’t simple approval percentages. The three remixed pairs use each food’s existing score, with no new vote between the two foods. Original archive pairs with “live” percentages stay together and aren’t used in remixes. <a href="https://danboland.net/2026/02/18/whats-next-for-scrandle.html" target="_blank" rel="noopener noreferrer">The creator explains the rating system ↗</a></p></details>
+    </aside>
+
+    <section class="browse" aria-label="Find food pairs">
+      <label class="search-label" for="search">Find a food, venue or country<input id="search" type="search" placeholder="Try pizza, chicken, Japan…" autocomplete="off"></label>
+      <div class="browse-actions"><label class="selected-filter"><input id="suggested-only" type="checkbox" checked>Suggested five</label><label class="selected-filter"><input id="selected-only" type="checkbox">Chosen pairs only</label><button id="toggle-ratings" type="button" aria-pressed="false">Show all ratings</button></div>
+      <p id="results-count" class="muted" role="status">5 of 53 pairs shown</p>
+    </section>
+
+    <div id="pair-grid" class="pair-grid" aria-label="Food pair candidates"></div>
+    <p id="no-results" class="empty-state" hidden>No matching pairs. Try another search or turn off the pair filters.</p>
+    <noscript>Enable JavaScript to see the photos and choose your pairs.</noscript>
+
+    <footer><p>Ratings are frozen from the source snapshot collected on 13 December 2026. Saving keeps your shortlist in this browser; the download contains the five pairs, their ratings and source links.</p><p>Food photos and ratings: <a href="https://scrandle.com/" target="_blank" rel="noopener noreferrer">Scrandle</a> and the original posts linked under each reveal. <a href="RESEARCH.md">Research notes</a> · <a href="../../index.html">Main quiz ↗</a></p></footer>
+  </main>
+
+  <dialog id="photo-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-heading"><h2 id="viewer-title">Pair preview</h2><button id="close-viewer" type="button" autofocus>Close · Esc</button></div>
+    <div id="viewer-photos" class="viewer-photos"></div>
+  </dialog>
+</body>
+</html>

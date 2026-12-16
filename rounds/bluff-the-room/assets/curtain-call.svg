@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="Fact and Fiction game-show cards">
+  <defs>
+    <pattern id="lights" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="17" cy="17" r="4" fill="#e5f593"/></pattern>
+    <pattern id="checks" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 0h14v14H0zm14 14h14v14H14z" fill="#251a3e"/></pattern>
+  </defs>
+  <ellipse cx="387" cy="668" rx="264" ry="38" fill="#100c23" opacity=".55"/>
+  <path d="M78 141Q380 27 682 141V564Q380 662 78 564Z" fill="#38254e" stroke="#af80c5" stroke-width="2"/>
+  <path d="M100 149Q380 50 660 149V548Q380 635 100 548Z" fill="none" stroke="url(#lights)" stroke-width="19"/>
+  <g transform="rotate(-13 319 340)">
+    <rect x="129" y="170" width="356" height="407" rx="19" fill="#110d22" opacity=".35" transform="translate(10 13)"/>
+    <rect x="129" y="170" width="356" height="407" rx="19" fill="#ffb1c8"/>
+    <rect x="143" y="184" width="328" height="379" rx="10" fill="none" stroke="#642744" stroke-width="2"/>
+    <text x="165" y="223" fill="#642744" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">BELIEVE IT OR BLUFF IT</text>
+    <text x="306" y="388" text-anchor="middle" fill="#642744" font-family="Georgia,serif" font-size="89" font-style="italic">Fiction</text>
+    <path d="M166 468h278m-278 13h278" stroke="#642744" stroke-width="2"/>
+    <text x="165" y="531" fill="#642744" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">A VERY CONVINCING LIE</text>
+  </g>
+  <g transform="rotate(12 474 422)">
+    <rect x="326" y="274" width="293" height="330" rx="17" fill="#110d22" opacity=".4" transform="translate(8 10)"/>
+    <rect x="326" y="274" width="293" height="330" rx="17" fill="#e5f593"/>
+    <rect x="339" y="287" width="267" height="304" rx="8" fill="none" stroke="#354226" stroke-width="2"/>
+    <text x="358" y="325" fill="#354226" font-family="Arial,sans-serif" font-size="11" letter-spacing="2.5">ODDLY ENOUGH, IT'S A</text>
+    <text x="474" y="457" text-anchor="middle" fill="#251a3e" font-family="Georgia,serif" font-size="100">Fact.</text>
+    <rect x="355" y="506" width="236" height="28" fill="url(#checks)"/>
+    <text x="357" y="567" fill="#354226" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">YOU COULDN'T MAKE IT UP</text>
+  </g>
+  <path d="m618 164 10 29 30 10-30 10-10 29-10-29-30-10 30-10zM116 552l8 24 24 8-24 8-8 24-8-24-24-8 24-8z" fill="#e5f593"/>
+  <path d="m178 102 13-27m-33 10-25-10m501 542 19 24m-2-42 30 3" fill="none" stroke="#ff8eaf" stroke-width="3"/>
+</svg>

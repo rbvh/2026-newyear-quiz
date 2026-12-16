@@ -1,0 +1,19 @@
+{
+  "mode": "daily",
+  "game_id": "2026-09-30",
+  "rounds": 1,
+  "answers": 770,
+  "categories": {
+    "Words, Language & Numbers": 1
+  },
+  "prompts": [
+    {
+      "round": 7,
+      "file": "07-real-life-language-that-uses-a-non-latin-writing-system.txt",
+      "folder": "07-real-life-language-that-uses-a-non-latin-writing-system",
+      "prompt": "Name a real-life language that uses a non-Latin writing system",
+      "answers": 770
+    }
+  ],
+  "generated_at": "2026-12-11T07:26:41.215Z"
+}
