@@ -451,14 +451,18 @@
     $('slide-count').textContent = deck.length;
     const next = deck[slide + 1];
     $('next').innerHTML = current.kind === 'end' ? next ? 'Tiebreaker <span>→</span>' : 'Back to start <span>↗</span>' : !next ? 'Back to leaderboard <span>↙</span>' : current.kind === 'cover' ? 'Let’s play <span>↗</span>' : current.kind === 'intro' ? `${current.round?.slot === 'finale' ? 'Start auction' : current.round?.slot === 'standalone' ? 'Start question' : 'Start set'} <span>→</span>` : next?.round?.slot === 'standalone' && next.round.id !== current.round?.id ? 'Standalone question <span>↗</span>' : next?.kind === 'intro' ? next.round?.slot === 'finale' ? 'The ultimate round <span>↗</span>' : 'Next set <span>↗</span>' : next?.kind === 'end' ? 'Leaderboard <span>↗</span>' : 'Next question <span>→</span>';
-    if (current.kind === 'break') $('next').innerHTML = 'Resume quiz <span>→</span>';
+    if (current.kind === 'sound-check') $('next').innerHTML = 'Continue to quiz <span>→</span>';
+    else if (current.kind === 'break') $('next').innerHTML = 'Resume quiz <span>→</span>';
     else if (next?.kind === 'break') $('next').innerHTML = 'Take a break <span>→</span>';
     document.title = quiz.title;
-    if (current.kind === 'cover') {
+    if (current.kind === 'sound-check') {
+      $('stage').innerHTML = window.QuizSoundCheck.markup();
+      presentationCleanup = window.QuizSoundCheck.mount($('stage'), { onContinue: () => goTo(slide + 1) });
+    } else if (current.kind === 'cover') {
       const titleWords = quiz.title.split(/\s+/);
       const lastWord = titleWords.pop();
       $('stage').innerHTML = `<section class="cover"><div class="cover-copy"><h1>${escapeHTML(titleWords.join(' '))}<br><em>${escapeHTML(lastWord)}</em><span style="color:var(--orange)">.</span></h1><div class="cover-cta"><button class="next-button" id="start">Let’s play <span>↗</span></button></div></div><div class="cover-art">${coverArt()}</div></section>`;
-      $('start').addEventListener('click', () => goTo(1));
+      $('start').addEventListener('click', () => goTo(slide + 1));
     } else if (current.kind === 'teams') {
       $('stage').innerHTML = scoreboard.setupMarkup(teamReturnSlide !== null);
       teamSetup = scoreboard.mountSetup($('stage'), () => {
@@ -498,7 +502,7 @@
   }
 
   function goTo(index) {
-    if (teamSetup && !teamSetup.save({ requireTeam: index > 1 })) return false;
+    if (teamSetup && !teamSetup.save({ requireTeam: index > buildDeck().findIndex(item => item.kind === 'teams') })) return false;
     if (teamSetup) teamReturnSlide = null;
     slide = Math.max(0, Math.min(buildDeck().length - 1, index));
     render();
@@ -533,12 +537,12 @@
     const slideButton = item => {
       const question = quiz.questions[item.questionIndex];
       if (item.kind === 'break') return `<button class="slide-item ${item.index === slide ? 'active' : ''}" data-slide="${item.index}" ${item.index === slide ? 'aria-current="true"' : ''}><span>Ⅱ</span><strong>Halfway break</strong></button>`;
-      const title = item.kind === 'cover' ? 'Title slide' : item.kind === 'teams' ? 'Team setup' : item.kind === 'end' ? 'Leaderboard' : item.kind === 'intro' ? `Intro · ${item.round.name}` : window.QuizStructure.questionLabel(question, item.ordinal);
-      const marker = item.kind === 'cover' ? '✳' : item.kind === 'teams' ? '◎' : item.kind === 'end' ? '↗' : item.kind === 'intro' ? '▶' : String(item.ordinal).padStart(2, '0');
+      const title = item.kind === 'sound-check' ? 'Sound check' : item.kind === 'cover' ? 'Title slide' : item.kind === 'teams' ? 'Team setup' : item.kind === 'end' ? 'Leaderboard' : item.kind === 'intro' ? `Intro · ${item.round.name}` : window.QuizStructure.questionLabel(question, item.ordinal);
+      const marker = item.kind === 'sound-check' ? '◉' : item.kind === 'cover' ? '✳' : item.kind === 'teams' ? '◎' : item.kind === 'end' ? '↗' : item.kind === 'intro' ? '▶' : String(item.ordinal).padStart(2, '0');
       return `<button class="slide-item ${item.kind === 'intro' ? 'intro-slide-item' : ''} ${item.index === slide ? 'active' : ''}" data-slide="${item.index}" ${item.index === slide ? 'aria-current="true"' : ''}><span>${marker}</span><strong>${escapeHTML(title)}</strong></button>`;
     };
     const blocks = window.QuizStructure.pickerBlocks(quiz, deck);
-    const bookends = `<div class="slide-bookends">${deck.map((item, index) => ({ ...item, index })).filter(item => ['cover', 'teams', 'end'].includes(item.kind)).map(slideButton).join('')}</div>`;
+    const bookends = `<div class="slide-bookends">${deck.map((item, index) => ({ ...item, index })).filter(item => ['sound-check', 'cover', 'teams', 'end'].includes(item.kind)).map(slideButton).join('')}</div>`;
     $('slide-list').innerHTML = bookends + blocks.map(block => {
       const set = block.groups.find(group => group.round?.slot === 'set');
       const standalone = block.groups.find(group => group.round?.slot === 'standalone');

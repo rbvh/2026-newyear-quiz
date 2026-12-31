@@ -14,7 +14,7 @@ A TV quiz for a host and teams answering on paper. Eight rounds of five question
    Use `python` instead of `python3` if that’s your system’s command.
 
 3. Open **http://localhost:8000/** in a browser. Keep the terminal running; press **Ctrl+C** there to stop the server.
-4. Connect your TV, select it as the sound output, and enter full screen. Start the quiz and enter the team names.
+4. Connect your TV, select it as the sound output, and enter full screen. The opening **Sound check** slide plays three short beeps: press **Play test sound** or **P**, adjust the volume, then continue to the title slide and team setup. You can revisit Sound check through **All slides**.
 
 The quiz and its media work offline. Keep the whole project folder together when moving computers. Use the local server so Krillion answer checking works too.
 

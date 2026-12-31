@@ -14,7 +14,7 @@
     return groups;
   }
   function buildDeck(quiz) {
-    const deck = [{ kind: 'cover' }, { kind: 'teams' }];
+    const deck = [{ kind: 'sound-check' }, { kind: 'cover' }, { kind: 'teams' }];
     const groups = sections(quiz);
     const addGroup = group => {
       if (group.round && group.round.intro !== false) deck.push({ kind: 'intro', round: group.round, questionIndex: group.questions[0].questionIndex });

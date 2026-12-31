@@ -363,8 +363,8 @@ test('eight blocks pair each set of five with one standalone slot', () => {
   assert.equal(standalones.length, 8);
   assert.deepEqual(standalones.map(round => round.id), ['originle-1', 'standalone-2', 'standalone-6', 'originle-2', 'standalone-4', 'standalone-7', 'originle-3', 'standalone-8']);
   const deck = structure.buildDeck(quiz);
-  assert.equal(deck.length, 89);
-  assert.equal(deck[1].kind, 'teams');
+  assert.equal(deck.length, 90);
+  assert.deepEqual(copy(deck.slice(0, 3).map(slide => slide.kind)), ['sound-check', 'cover', 'teams']);
   const blocks = structure.pickerBlocks(quiz, deck).filter(block => block.number);
   assert.equal(blocks.length, 8);
   blocks.forEach((block, index) => {
@@ -739,7 +739,7 @@ test('Pakistan is an optional seven-slide segment after the regular finish', () 
   const deck = structure.buildDeck(quiz);
   const finish = deck.findIndex(slide => slide.kind === 'end');
   const reserve = deck.slice(finish + 1);
-  assert.equal(finish, 81);
+  assert.equal(finish, 82);
   assert.equal(reserve.length, 7);
   assert.equal(reserve[0].kind, 'intro');
   assert.ok(reserve.every(slide => slide.round.id === 'originle-tiebreaker'));
@@ -751,7 +751,7 @@ test('Pakistan is an optional seven-slide segment after the regular finish', () 
   const withoutReserve = copy(quiz);
   withoutReserve.questions = withoutReserve.questions.filter(q => q.round !== reserve[0].round.name);
   const regular = structure.buildDeck(withoutReserve);
-  assert.equal(regular.length, 82);
+  assert.equal(regular.length, 83);
   assert.equal(structure.nextIndex(regular, regular.length - 1), 0);
   const optionalPicker = structure.pickerBlocks(quiz, deck).filter(block => !block.number);
   assert.equal(optionalPicker.length, 3);
