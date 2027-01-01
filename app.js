@@ -364,6 +364,7 @@
   function toggleTimer() { countdown?.toggle(); }
 
   function stopMedia() {
+    window.KrillionDiveSound?.stop();
     stopDemo();
     document.querySelectorAll('audio,video').forEach((media) => media.pause());
     const iframe = document.querySelector('iframe');
@@ -720,6 +721,7 @@
   $('open-help').addEventListener('click', () => openDialog('help-dialog'));
 
   function updateSoundIcon() {
+    window.KrillionDiveSound?.setMuted(muted);
     $('sound').innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/>${muted ? '<path d="M16 9l5 6m0-6l-5 6"/>' : '<path d="M15 8a6 6 0 010 8m3-11a10 10 0 010 14"/>'}</svg>`;
     $('sound').setAttribute('aria-label', muted ? 'Unmute sound effects' : 'Mute sound effects');
     $('sound').setAttribute('aria-pressed', String(muted));

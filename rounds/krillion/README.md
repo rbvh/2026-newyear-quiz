@@ -47,6 +47,7 @@ Revision 32 replaces the old two sets in saved quizzes and imports, keeps host t
 | `round.js` | Five-question sets, factory and saved-selection upgrade |
 | `presentation.js`, `theme.css` | Intro, slides and ocean theme |
 | `checker.js`, `checker.css` | Input, spelling choices, pictures and sinking result |
+| `dive-sound.js`, `assets/audio/` | Original underwater tension effect, synced to the descent |
 | `tiers.js`, `matcher.js`, `worker.js` | Points, matching and background answer loading |
 | `index.html`, `practice.js`, `practice.css` | Standalone question picker and practice |
 | `catalog.js` | Generated metadata for the ten retained prompts |
@@ -65,3 +66,11 @@ node --test rounds/krillion/tests/*.test.cjs tests/*.test.cjs
 ```
 
 The checker uses a worker so larger answer lists do not block typing or navigation. Leaving a slide terminates its checker; revisiting starts with a clear input and result.
+
+The dive reveal plays an original seven-second underwater effect made with Sound:
+low pressure, bubbles and distant sonar. It follows the animation for two to
+seven seconds, grows darker with depth and fades at the completed result. The
+quiz's **M** / sound button mutes it immediately. Skipping the animation,
+leaving the slide or switching tabs stops the effect. Instant results and
+unmatched guesses stay silent. The WAV and MP3 are local, so no network service
+is needed during the quiz.

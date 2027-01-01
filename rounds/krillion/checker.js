@@ -14,6 +14,7 @@
   };
 
   function createChecker(container, { onMatch } = {}) {
+    const diveSound = window.KrillionDiveSound?.create();
     container.classList.add('krillion-widget');
     container.innerHTML = `<form class="krillion-form"><label>Your answer<input class="krillion-input" name="answer" placeholder="What comes to mind?" maxlength="200" autocomplete="off" autocapitalize="off" spellcheck="false" required disabled></label><button class="krillion-check" disabled>Check answer ↗</button></form><div class="krillion-answer-options"><p class="krillion-help">Small spelling slips are okay. Press Enter to check.</p><label class="krillion-reveal-setting"><input class="krillion-reveal-toggle" type="checkbox">Dive reveal</label></div><p class="krillion-motion-note" hidden>Reduced motion is on. Enable Dive reveal to see the sinking animation.</p><p class="krillion-status" role="status"></p><div class="krillion-error" role="alert" hidden><p></p><button class="krillion-retry" type="button">Try loading again</button></div><section class="krillion-result" aria-label="Answer result" aria-live="polite" aria-atomic="true" hidden></section>`;
     const input = container.querySelector('.krillion-input');
@@ -72,6 +73,7 @@
     let pendingReveal = null;
 
     function stopDive() {
+      diveSound?.stop();
       cancelDive();
       cancelDive = () => {};
       pendingReveal = null;
@@ -150,6 +152,8 @@
       };
       const finish = (instant = false) => {
         if (completed || destroyed) return;
+        if (instant) diveSound?.stop();
+        else diveSound?.finish();
         completed = true;
         cancelled = true;
         clearTimeout(timeout);
@@ -192,6 +196,7 @@
         onMatch?.(result.entry);
       };
       const descend = index => {
+        diveSound?.descend(index + 1);
         ocean.style.setProperty('--dive-level', index + 1);
         later(() => {
           levels[index].classList.add('is-passed');
@@ -208,7 +213,10 @@
       };
       cancelDive = () => { cancelled = true; clearTimeout(timeout); status.textContent = ''; };
       pendingReveal = { finish };
-      if (animated) later(() => descend(0), DIVE_TIMING.start);
+      if (animated) {
+        diveSound?.start(DIVE_TIMING.start + (depth + 1) * DIVE_TIMING.move + depth * DIVE_TIMING.pause + DIVE_TIMING.settle);
+        later(() => descend(0), DIVE_TIMING.start);
+      }
       else finish(true);
     }
 
@@ -248,6 +256,7 @@
           const button = element('button', 'krillion-choice', entry.answer);
           button.type = 'button';
           button.addEventListener('click', () => {
+            diveSound?.unlock();
             input.value = entry.answer;
             presentResult({ status: 'match', entry, corrected: true }, guess);
           });
@@ -324,6 +333,7 @@
     container.querySelector('.krillion-form').addEventListener('submit', event => {
       event.preventDefault();
       if (!ready || checking || !input.value.trim()) return;
+      diveSound?.unlock();
       checking = true;
       setEnabled(false);
       status.textContent = '';
@@ -355,6 +365,7 @@
       destroy() {
         destroyed = true;
         stopDive();
+        diveSound?.destroy();
         abyssDialog.close();
         reducedMotion.removeEventListener('change', updateRevealPreference);
         worker?.terminate();
